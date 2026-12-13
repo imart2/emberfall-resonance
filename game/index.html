@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Resonance — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="rail">
+    <div id="logo">EMBERFALL<span>RESONANCE</span></div>
+    <div id="map-title">🗺 THE SPIRE · 12 FLOORS</div>
+    <div id="map"></div>
+    <div id="map-legend">⚔ fight · 💀 elite · 🪙 shop<br>🔥 rest · ? event · 🎁 treasure</div>
+  </aside>
+  <main id="stage">
+    <header id="hud"></header>
+    <section id="heatbar"></section>
+    <section id="primed-strip" hidden></section>
+    <section id="arena"></section>
+    <section id="handzone"></section>
+  </main>
+  <div id="overlay" hidden></div>
+  <div id="toast" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
